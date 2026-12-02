@@ -25,6 +25,7 @@ def 정제(df):
 #df = pd.read_csv("scores_2026.csv")
 #df = 정제(df)
 
+
 #df = df[df["과목"] == "수학"]
 #print(len(df))
 
